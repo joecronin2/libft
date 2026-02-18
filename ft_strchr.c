@@ -25,5 +25,5 @@ char	*ft_strchr(const char *s, int c)
 // int main()
 // {
 // 	ft_strchr("hello world", '\0');
-// 	return 0;
+// 	return (0);
 // }
